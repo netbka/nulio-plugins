@@ -1,0 +1,19 @@
+{
+  "name": "nulio",
+  "displayName": "Nulio",
+  "description": "Вопросы ИИ о данных ваших баз 1С:Предприятие — с вашими правами пользователя 1С.",
+  "shortDescription": "Данные баз 1С",
+  "homepage": "https://nulio.ru",
+  "repository": "https://github.com/netbka/nulio-plugins",
+  "logo": "logo.png",
+  "keywords": [
+    "1c",
+    "accounting",
+    "mcp"
+  ],
+  "mcpServers": {
+    "nulio": {
+      "url": "https://nulio.ru/mcp"
+    }
+  }
+}

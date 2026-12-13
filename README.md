@@ -86,6 +86,10 @@ agy plugin install https://github.com/netbka/nulio-plugins
 
 Плагин запускает `mcp-remote` так же, как пакет DeepSeek Harness.
 
+## Devin
+
+Папка `devin/` — плагин для каталога Devin: сервер `https://nulio.ru/mcp`, вход через браузер.
+
 ## LM Studio
 
 Добавьте в `mcp.json` LM Studio (Program → Install → Edit mcp.json):
