@@ -1,0 +1,35 @@
+{
+  "name": "nulio",
+  "owner": {
+    "name": "Nulio",
+    "email": "peter.mamrukov@nulio.ru"
+  },
+  "metadata": {
+    "description": "Плагины Nulio: ИИ и базы 1С с правами пользователя 1С."
+  },
+  "plugins": [
+    {
+      "name": "nulio",
+      "source": "./claude-code",
+      "description": "Подключает ИИ к базам 1С:Предприятие компании через Nulio (https://nulio.ru/mcp, вход через OAuth). ИИ видит и делает в 1С только то, что разрешено вашему пользователю 1С; изменения идут через предпросмотр и подтверждение.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nulio",
+        "email": "peter.mamrukov@nulio.ru",
+        "url": "https://nulio.ru"
+      },
+      "homepage": "https://nulio.ru",
+      "license": "MIT",
+      "keywords": [
+        "1c",
+        "1с",
+        "1c-enterprise",
+        "accounting",
+        "erp",
+        "mcp",
+        "russia"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

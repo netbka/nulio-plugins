@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nulio": {
+      "type": "http",
+      "url": "https://nulio.ru/mcp"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "nulio",
+  "version": "1.0.0",
+  "description": "Вопросы ИИ о данных ваших баз 1С:Предприятие — с вашими правами пользователя 1С.",
+  "mcpServers": {
+    "nulio": {
+      "httpUrl": "https://nulio.ru/mcp"
+    }
+  }
+}
